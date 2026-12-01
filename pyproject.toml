@@ -1,6 +1,6 @@
 [project]
 name = "pluralize-py"
-version = "0.1.0"
+version = "0.1.1"
 description = "Python library that converts English singular nouns to their plural forms."
 requires-python = ">=3.10"
 dependencies = []
